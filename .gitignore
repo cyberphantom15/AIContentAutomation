@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Confidential credentials
+.env
+.env.*
+!.env.example
+credentials.json
+credentials/
+secrets/
+client_secret*.json
+token*.json
+oauth_token*.json
+api_keys.json
+
+# Private input data
+data/raw/
+data/private/
+
+# Generated content
+output/
+outputs/
+renders/
+temp/
+logs/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local AI models
+models/
+*.gguf
+*.safetensors
