@@ -253,3 +253,24 @@ logs/
 models/
 *.gguf
 *.safetensors
+
+# Frontend / Node.js
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+frontend/.vite/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Frontend test & coverage artifacts
+frontend/coverage/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+.vitest/
